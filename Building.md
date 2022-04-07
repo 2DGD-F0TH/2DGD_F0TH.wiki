@@ -17,6 +17,7 @@ Before building the book, you might want to decide your favourite programming la
 - Python 3: `make python`
 - C++: `make cpp`
 - JavaScript: `make js`
+- Lua: `make lua`
 
 **EPub Version:**
 
@@ -24,5 +25,6 @@ Before building the book, you might want to decide your favourite programming la
 - Python 3: `make epub_python`
 - C++: `make epub_cpp`
 - JavaScript: `make epub_js`
+- Lua: `make epub_lua`
 
 *The old "Pseudocode without syntax highlighting" has been discontinued*
