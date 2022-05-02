@@ -26,3 +26,5 @@ At the moment there is no well-defined structure on how you should structure you
 - Create a new repository for the book, called `2DGD_F0TH_[your code]` (for example: `2DGD_F0TH_de` for German);
 - Copy the structure from the [original project](https://github.com/2DGD-F0TH/2DGD_F0TH);
 - Start Translating!
+
+Translations are considered derivative works, and are to be licensed under the [Creative Commons BY-NC-SA 4.0 License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
