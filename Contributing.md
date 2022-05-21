@@ -19,7 +19,7 @@ There are some guidelines your contributions should meet to be added to the book
 
 - Algorithms **must** be written in pseudo-code first, in a platform agnostic way: the pseudocode version is the one that all the language-specific versions are based on. If you want to put other type of code, like C++ or Python, you can, in the appropriate "listings" folders but there must be a pseudo-code version.
 - The most important algorithms (like search algorithms or graph navigation ones) will greatly benefit from a big-O estimate of their worst case (although this won't be mandatory), other estimates in addition to this one are welcome (slices of code don't necessarily need estimates, but you can add them if you think they would help). This will help the reader distinguish between better and worse-performing algorithms.
-- You should avoid using overly technical terms, if possible. If that is not possible, then you should define such term in the "Glossary" appendix of the book and add a ~[g]~ at the end of the term (so that the reader knows such term is in the glossary).
+- You should avoid using overly technical terms, if possible. If that is not possible, then you should define such term in the "Glossary" appendix of the book. Check below for more details.
 - If you want to add a `{{placeholder}}`, remember to follow that with a `<!-- TODO: ..... -->` so that it's easy to understand what's missing.
 
 These are not strict requirements, they won't make your pull request get rejected, but you may be asked to tweak some things.
@@ -195,6 +195,32 @@ This is a title {.unnumbered .unlisted}
 ```
 
 That `{.unnumbered .unlisted}` defines an "unnumbered and unlisted section", which is mostly an aesthetic choice that I used to make some appendices (like the Glossary) appear in a cleaner manner in the Table of Contents.
+
+Glossary
+--------
+
+This book doesn't use any special system to manage glossary entries, so to be as compatible as possible with all the current and future output formats.
+
+This means we have to estabilish some rules:
+
+- Words in the glossary should be marked in italic/slanted and with a subscript `[g]`. This has to be escaped or it may end up breaking the internal link.
+- Inside the glossary appendix, each word needs to have an anchor to be linked correctly. All anchors will begin with `#gl_` and such anchors should not be used anywhere else.
+- The glossary section needs to be created using Pandoc Markdown's "list of definitions" functionality.
+
+An example is worth a thousand words. Let's imagine that we want to create a glossary link for "complex concept", first we create a section in our glossary (the simplest part):
+
+```
+[Complex Concept]{#gl_complexconcept}
+: Definition of a complex cocept here
+```
+
+Now we save the glossary and continue on the file where we want to link our glossary topic:
+
+```
+Here we need to express a *[complex concept~\[g\]~](#gl_complexconcept)*
+```
+
+We are using square brackets to create a link to the `#gl_complexconcept` ancor, while we use the backslash to escape the letter "g" between square brackets. Then we use the tilde to make a subscript for the letter g.
 
 Miscellaneous
 -------------
