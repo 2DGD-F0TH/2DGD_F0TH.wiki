@@ -109,3 +109,63 @@ $$a \land b = c$$
 This will show the following formula, in a line on its own, separated from the rest of the text:
 
 ![Simple Formula](./images/formula.png)
+
+### Writing your first contribution
+
+To write your contributions, you will need a Markdown Editor. You can use [Ghostwriter](https://ghostwriter.kde.org/download/) (which also has a nice integrated Markdown Cheatsheet!)
+
+First thing is configuring: you just need to go on Settings -> Preview Options and select "Pandoc" as Markdown Flavour. Some of the customizations will now show properly (like images, due to how the book is currently structures, or code listings, because they're injected at build-time).
+
+![Configuring Ghostwriter](./images/ghostwriter_conf.png)
+
+Now you can open one of the book files and start writing:
+
+![Writing in Ghostwriter 1/3](./images/ghostwriter_writing_1.png)
+
+As you write more, the preview on the right side of the screen will update accordingly.
+
+![Writing in Ghostwriter 2/3](./images/ghostwriter_writing_1.png)
+
+Now that we've written an entire section, we can save and get to the next step. It is best to keep our edits small and commit them often, instead of giving huge contributions in one single commit: it makes checking them a lot easier.
+
+### Committing your contribution
+
+Now we will open Gitnuro again, and do what is called a "commit": a way to write in stone (in the project history) our contribution, so it can be traced and saved.
+
+Gitnuro will show something new: first thing is the "Uncommitted Changes" message on top of the graph, and second thing is the file we changed is now showing in the "Unstaged" area.
+
+![Committing our first contribution 1/5](./images/commit_1.png)
+
+Now we will add our edited file to the "staging area" by clicking on the "stage" button that appears when we hover on the file.
+
+![Committing our first contribution 2/5](./images/commit_2.png)
+
+Now the file will have moved to the "staging area". On the top right of the screen.
+
+![Committing our first contribution 3/5](./images/commit_3.png)
+
+The only thing left to do is writing a very short comment about what we did and click on the "commit" button.
+
+![Committing our first contribution 4/5](./images/commit_4.png)
+
+You can see that our new commit appears on the top of the graph. If we want to update our online version, we just need to press the "Push" button. It's possible that Gitnuro will request your GitHub credentials, that is normal.
+
+### Sending a pull request
+
+Now that you have updated your GitHub copy, you can create a merge request towards the official repository, to have your contribution officially added to the book.
+
+First thing, you need to go to your own copy of the book on GitHub and click on the "Pull Requests" tab. From there, click on "Pull Requests", from there click on the "New Pull Request" button.
+
+![Sending a pull request 1/3](./images/pull_1.png)
+
+From here you may need to click on the "Compare across forks" link and make sure that the repository on the left (the one receiving the pull request) is the original book repository (`2DGD_F0TH/2DGD_F0TH`), while the one on the right is **your personal fork** that we created at the beginning.
+
+![Sending a pull request 2/3](./images/pull_2.png)
+
+If everything is correct, you will see the page changing and showing the differences between your edited copy (on the right) and the current copy of the book (on the left). After that you can click on "Create Pull Request".
+
+From here, just compile the small questionnaire (it will make it easier to understand what changes have been made and why) and then click on "Create pull request".
+
+![Sending a pull request 3/3](./images/pull_3.png)
+
+**Congratulations, you have successfully contributed to the book!**
