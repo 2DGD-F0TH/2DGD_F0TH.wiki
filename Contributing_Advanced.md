@@ -124,9 +124,14 @@ Now you can open one of the book files and start writing:
 
 As you write more, the preview on the right side of the screen will update accordingly.
 
-![Writing in Ghostwriter 2/3](./images/ghostwriter_writing_1.png)
+![Writing in Ghostwriter 2/3](./images/ghostwriter_writing_2.png)
 
-Now that we've written an entire section, we can save and get to the next step. It is best to keep our edits small and commit them often, instead of giving huge contributions in one single commit: it makes checking them a lot easier.
+Now that we've written an entire section, we can save and get to the next step.
+
+![Writing in Ghostwriter 3/3](./images/ghostwriter_writing_3.png)
+
+
+It is best to keep our edits small and commit them often, instead of giving huge contributions in one single commit: it makes checking them a lot easier.
 
 ### Committing your contribution
 
